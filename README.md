@@ -6,10 +6,10 @@ Following the [native integration of Whisper into Praat](https://praat.org/manua
 
 Nevertheless, Praanscribe may still be useful for researchers and developers interested in:
 
-- Batch processing and automatic transcription of audio files.
-- Customising silence detection and segmentation parameters.
-- Generation of Praat TextGrid files in Python.
-- Integration into existing automated research workflows.
+- Batch processing and automatic transcription of audio files,
+- Customising silence detection and segmentation parameters,
+- Generation of Praat TextGrid files in Python,
+- Integration into existing automated research workflows, etc.
 
 Praanscribe also remains available as an open-source resource for those who wish to adapt or extend its underlying implementation.
 
