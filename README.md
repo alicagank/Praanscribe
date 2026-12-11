@@ -2,7 +2,7 @@
 
 # Project Status: Retired from Active Development
 
-Following the [native integration of Whisper into Praat](https://praat.org/manual/Speech_recognition.html), I have decided to retire Praanscribe from active development, as much of its original purpose can now be fulfilled directly within Praat.
+Following the [native integration of Whisper into Praat](https://praat.org/manual/Speech_recognition.html), I have decided to retire Praanscribe from active development, as much of its original purpose can now be fulfilled directly within Praat, which is very nifty.
 
 Nevertheless, Praanscribe may still be useful for researchers and developers interested in:
 
@@ -13,7 +13,7 @@ Nevertheless, Praanscribe may still be useful for researchers and developers int
 
 Praanscribe also remains available as an open-source resource for those who wish to adapt or extend its underlying implementation.
 
-The source code and existing releases will remain publicly available. Users are welcome to continue using, modifying, and forking the project. However, no further updates are planned for the foreseeable future.
+**The source code and existing releases will remain publicly available**. Users are welcome to continue using, modifying, and forking the project. However, **no further updates are planned for the foreseeable future**.
 
 Thank you to everyone who has used, supported, or expressed interest in Praanscribe throughout its development! :)
 
